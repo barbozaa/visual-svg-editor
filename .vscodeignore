@@ -1,0 +1,16 @@
+src/**
+.vscode/**
+.vscode-test/**
+.gitignore
+tsconfig.json
+*.md
+!README.md
+!demo.gif
+node_modules
+.eslintrc.json
+coverage/**
+html/**
+test.svg
+image.png
+*.backup
+vitest.config.ts
